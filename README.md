@@ -1,16 +1,41 @@
-# React + Vite
+# Karo Pitch – Demo Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a demo landing page built as part of the internship assignment for KaroStartup.
 
-Currently, two official plugins are available:
+The website showcases the concept of **Karo Pitch**, a platform where early-stage founders across India can pitch their startups to investors and gain visibility.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Karo Pitch aims to help founders, especially from Tier-2 and Tier-3 cities, connect with investors and raise funding through structured pitch events and a discovery platform.
 
-## Expanding the ESLint configuration
+This landing page demonstrates the platform concept with a clean modern UI and sections explaining the product.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Features
+
+The homepage includes:
+
+- Hero section introducing the platform
+- About Karo Pitch
+- How the pitching process works
+- Startup categories that can apply
+- Featured startups section
+- Investors section
+- Call-to-action for founders to apply
+
+---
+
+## 🛠 Technologies Used
+
+- React
+- Vite
+- JavaScript (ES6)
+- CSS
+- Google Fonts
+
+---
+
+## 📂 Project Structure
